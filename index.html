@@ -127,12 +127,12 @@
     margin:9px 2px 1px;font-size:11px;color:#A08A72;
   }
   /* gentle float while motion is on */
-  .map-wrap.motion .pin{animation:float 4s ease-in-out infinite}
-  .map-wrap.motion .pin:nth-of-type(2n){animation-delay:.7s}
-  .map-wrap.motion .pin:nth-of-type(3n){animation-delay:1.4s}
-  @keyframes float{0%,100%{transform:translate(-50%,-50%) translateY(0)}50%{transform:translate(-50%,-50%) translateY(-2.5px)}}
+  .map-wrap.motion .pin .e{display:inline-block;animation:float 4s ease-in-out infinite}
+  .map-wrap.motion .pin:nth-of-type(2n) .e{animation-delay:.7s}
+  .map-wrap.motion .pin:nth-of-type(3n) .e{animation-delay:1.4s}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-2.5px) rotate(3deg)}}
   @media (prefers-reduced-motion:reduce){
-    .map-wrap.motion .pin,.status-badge .pulse{animation:none}
+    .map-wrap.motion .pin .e,.status-badge .pulse{animation:none}
   }
 
   /* ---------- section heads ---------- */
@@ -198,7 +198,7 @@
   }
 
   /* ---------- progress ---------- */
-  .progress{height:7px;border-radius:999px;background:#EFE3D1;overflow:hidden;margin-top:8px}
+  .progress{display:block;height:7px;border-radius:999px;background:#EFE3D1;overflow:hidden;margin-top:8px}
   .progress > i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#D6A870,#B87B4C);transition:width .4s ease}
   .progress.line > i{background:linear-gradient(90deg,#8FC79B,#4E9A62)}
 
@@ -345,13 +345,13 @@
         <div class="map-wrap motion" id="mapWrap">
           <img src="office-map.jpg" alt="따뜻한 우드 톤의 아이소메트릭 주리 비서실 오피스 일러스트" width="1000" height="1249" loading="eager">
           <!-- pins -->
-          <button class="pin mine" style="left:52%;top:26%" data-part="hq" aria-label="지휘실 열기"><span class="e" aria-hidden="true">🎯</span>지휘실</button>
-          <button class="pin" style="left:24%;top:45%" data-part="meeting" aria-label="대회의실 열기"><span class="e" aria-hidden="true">🏛️</span>대회의실</button>
-          <button class="pin" style="left:85%;top:16%" data-part="point" aria-label="포인트 파트 열기"><span class="e" aria-hidden="true">🎁</span>포인트</button>
-          <button class="pin" style="left:71%;top:33%" data-part="work" aria-label="업무·메일 파트 열기"><span class="e" aria-hidden="true">💼</span>업무·메일</button>
-          <button class="pin" style="left:33%;top:59%" data-part="travel" aria-label="여행·예약 파트 열기"><span class="e" aria-hidden="true">🏨</span>여행·예약</button>
-          <button class="pin" style="left:54%;top:60%" data-part="schedule" aria-label="일정·알림 파트 열기"><span class="e" aria-hidden="true">🏫</span>일정·알림</button>
-          <button class="pin" style="left:78%;top:73%" data-part="lounge" aria-label="라운지 열기"><span class="e" aria-hidden="true">☕</span>라운지</button>
+          <button class="pin mine" style="left:52%;top:31%" data-part="hq" aria-label="지휘실 열기"><span class="e" aria-hidden="true">🎯</span>지휘실</button>
+          <button class="pin" style="left:25%;top:47%" data-part="meeting" aria-label="대회의실 열기"><span class="e" aria-hidden="true">🏛️</span>대회의실</button>
+          <button class="pin" style="left:85%;top:19%" data-part="point" aria-label="포인트 파트 열기"><span class="e" aria-hidden="true">🎁</span>포인트</button>
+          <button class="pin" style="left:72%;top:56%" data-part="work" aria-label="업무·메일 파트 열기"><span class="e" aria-hidden="true">💼</span>업무·메일</button>
+          <button class="pin" style="left:38%;top:63%" data-part="travel" aria-label="여행·예약 파트 열기"><span class="e" aria-hidden="true">🏨</span>여행·예약</button>
+          <button class="pin" style="left:57%;top:67%" data-part="schedule" aria-label="일정·알림 파트 열기"><span class="e" aria-hidden="true">🏫</span>일정·알림</button>
+          <button class="pin" style="left:80%;top:74%" data-part="lounge" aria-label="라운지 열기"><span class="e" aria-hidden="true">☕</span>라운지</button>
         </div>
         <p class="map-hint">👆 방이나 캐릭터를 눌러 파트 현황을 확인하세요</p>
       </div>
